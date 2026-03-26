@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "KheloYaar",
+    "slug": "kheloyaar",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "kheloyaar",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.kheloyaar.app"
+    },
+    "android": {
+      "package": "com.kheloyaar.app",
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
